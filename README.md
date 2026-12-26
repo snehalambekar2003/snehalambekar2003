@@ -131,8 +131,9 @@ An MSc academic project involving 16S rRNA sequencing data analysis, microbial d
 ## 🤝 Connect With Me
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/snehal-ambekar-bioinfo)
+<a href="https://www.linkedin.com/in/snehal-ambekar-bioinfo/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/snehalambekar2003)
 
