@@ -62,46 +62,68 @@ I'm an MSc Bioinformatics graduate (2026) with an interest in biological data an
 
 ---
 
-## 🚀 Featured Projects
 
-### 1. Multiple Disease Prediction System
+<h2 align="center">🚀 Featured Projects</h2>
 
-A machine learning-based web application for predicting multiple diseases using patient health parameters.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Developed using Python and Flask.
-- Implemented machine learning models using Scikit-learn.
-- Worked on data preprocessing, model training and evaluation.
+<h3>🩺 Multiple Disease Prediction System</h3>
 
-**Technologies:** Python | Flask | Pandas | NumPy | Scikit-learn
+<p>A machine learning-based web application for predicting five diseases using patient-provided health parameters.</p>
 
-[🔗 View Project](https://github.com/snehalambekar2003/multiple-disease-prediction)
+<p><strong>Technologies:</strong></p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Flask-black?style=flat&logo=flask">
+<img src="https://img.shields.io/badge/Scikit--learn-orange?style=flat">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat">
+</p>
 
-### 2. Microbiome Data Visualization Dashboard
+<p>
+<a href="https://github.com/snehalambekar2003/multiple-disease-prediction">
+<b>📂 View Repository →</b>
+</a>
+</p>
 
-A learning project focused on exploring microbiome data through interactive visualizations.
+</td>
+<td width="50%" valign="top">
 
-- Prepared and transformed data using Power Query.
-- Created measures using DAX.
-- Designed an interactive Power BI dashboard.
+<h3>📊 Microbiome Data Visualization Dashboard</h3>
 
-**Technologies:** Power BI | Power Query | DAX | Excel
+<a href="https://github.com/snehalambekar2003/Microbiome-Data-Visualization-Power-BI">
+<img src="https://raw.githubusercontent.com/snehalambekar2003/Microbiome-Data-Visualization-Power-BI/main/Dashboard_Image.png" width="100%" alt="Power BI Dashboard">
+</a>
 
-[🔗 View Project](https://github.com/snehalambekar2003/Microbiome-Data-Visualization-Power-BI.git)
+<p>An interactive Power BI dashboard for exploring simulated microbiome data, microbial diversity and bacterial abundance.</p>
 
-### 3. Microbiome Profiling Using QIIME 2
+<p><strong>Technologies:</strong></p>
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/Power_Query-217346?style=flat">
+<img src="https://img.shields.io/badge/DAX-4479A1?style=flat">
+<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white">
+</p>
 
-An MSc project involving microbiome profiling using 16S rRNA sequencing datasets.
+<p>
+<a href="https://github.com/snehalambekar2003/Microbiome-Data-Visualization-Power-BI">
+<b>📂 View Repository →</b>
+</a>
+</p>
 
-- Processed sequencing datasets using QIIME 2.
-- Performed microbial diversity analysis.
-- Explored taxonomic composition and community differences.
+</td>
+</tr>
+</table>
 
-**Technologies:** QIIME 2 | 16S rRNA | NGS | Bioinformatics
+<h3>🧬 Microbiome Profiling Using QIIME 2</h3>
 
----
+<p>An MSc academic project involving 16S rRNA sequencing data analysis, microbial diversity assessment and taxonomic profiling across different host systems.</p>
 
+<p><strong>Technologies:</strong> QIIME 2 | 16S rRNA | NGS | Bioinformatics</p>
 
-</div>
+<p><i>Academic project — GitHub repository coming soon.</i></p>
+
 
 ---
 
