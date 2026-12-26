@@ -73,19 +73,7 @@ A machine learning-based web application for predicting multiple diseases using 
 
 [🔗 View Project](https://github.com/snehalambekar2003/multiple-disease-prediction)
 
-### 2. Microbiome Profiling Using QIIME 2
-
-An MSc project involving microbiome profiling using 16S rRNA sequencing datasets.
-
-- Processed sequencing datasets using QIIME 2.
-- Performed microbial diversity analysis.
-- Explored taxonomic composition and community differences.
-
-**Technologies:** QIIME 2 | 16S rRNA | NGS | Bioinformatics
-
-[🔗 View Project](YOUR_QIIME2_PROJECT_LINK)
-
-### 3. Microbiome Data Visualization Dashboard
+### 2. Microbiome Data Visualization Dashboard
 
 A learning project focused on exploring microbiome data through interactive visualizations.
 
@@ -95,19 +83,20 @@ A learning project focused on exploring microbiome data through interactive visu
 
 **Technologies:** Power BI | Power Query | DAX | Excel
 
-[🔗 View Project](YOUR_POWERBI_PROJECT_LINK)
+[🔗 View Project](https://github.com/snehalambekar2003/Microbiome-Data-Visualization-Power-BI.git)
+
+### 3. Microbiome Profiling Using QIIME 2
+
+An MSc project involving microbiome profiling using 16S rRNA sequencing datasets.
+
+- Processed sequencing datasets using QIIME 2.
+- Performed microbial diversity analysis.
+- Explored taxonomic composition and community differences.
+
+**Technologies:** QIIME 2 | 16S rRNA | NGS | Bioinformatics
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=snehalambekar2003&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snehalambekar2003&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=snehalambekar2003&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -131,7 +120,7 @@ A learning project focused on exploring microbiome data through interactive visu
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/snehalambekar2003)
 
-📧 YOUR_EMAIL
+📧 snehalcambekar@gmail.com
 
 </div>
 
