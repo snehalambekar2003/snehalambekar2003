@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Snehal Ambekar Portfolio Banner">
+  <img src="./wide_sleek_tech_bioinformatics_themed_banner_with.png" width="100%" alt="Snehal Ambekar Portfolio Banner">
 </p>
 
 <div align="center">
